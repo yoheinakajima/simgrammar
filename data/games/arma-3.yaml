@@ -71,8 +71,13 @@ mechanics:
   role: core
   note: Weapons are heavily affected by external ballistics and recoil, so shooters account for drop and
     travel time at range.
+store_ids:
+  steam: 107410
+  wikidata: Q676123
 sources:
 - src-wikipedia-arma-3
 status: sourced
 provenance:
   created: 2026-10-24-catalog-gi
+  reviewed:
+  - 2026-12-12-store-ids-10-games

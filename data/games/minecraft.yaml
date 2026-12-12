@@ -105,8 +105,12 @@ mechanics:
     after a few minutes if not recovered.
 influenced_by:
 - dwarf-fortress
+store_ids:
+  wikidata: Q49740
 sources:
 - src-wikipedia-minecraft
 status: sourced
 provenance:
   created: 2026-10-24-catalog-gg
+  reviewed:
+  - 2026-12-12-store-ids-10-games

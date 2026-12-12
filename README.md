@@ -1,7 +1,7 @@
 # SimGrammar
 
 <!-- BEGIN GENERATED: byline -->
-By Yohei Nakajima, Pedro Lucca, and Shrey Kothari.
+By Yohei Nakajima, Pedro Lucca, Shrey Kothari, and [SimGrammar contributors](https://simgrammar.com/paper/#appendix-d-contributors).
 <!-- END GENERATED: byline -->
 
 An open, machine-readable atlas of simulation game mechanics: which games use which rule-systems, how each mechanic works and fails, which math/AI/ML/LLM results change what those mechanics can be, and where the design opportunities are.
@@ -53,6 +53,7 @@ Built from the run log: you appear here when your first pull request merges. Wha
 | Yohei Nakajima | [yoheinakajima](https://github.com/yoheinakajima) | 2026-10-23 | [x](https://x.com/yoheinakajima) · [linkedin](https://www.linkedin.com/in/yoheinakajima) · [yoheinakajima.com](https://yoheinakajima.com) |
 | Pedro Lucca | [heypedrolucca](https://github.com/heypedrolucca) | 2026-10-28 | [x](https://x.com/pedro_computer) · [linkedin](https://www.linkedin.com/in/pedro-lucca) · [pedrolucca.com](https://www.pedrolucca.com) |
 | Shrey Kothari | [shreyko-antim](https://github.com/shreyko-antim) | 2026-10-29 | [x](https://x.com/shreyko) · [linkedin](https://www.linkedin.com/in/shreyans-kothari) · [antimlabs.com](https://antimlabs.com) |
+| kvnloo | [kvnloo](https://github.com/kvnloo) | 2026-12-12 |  |
 <!-- END GENERATED: contributors -->
 
 ## Layout

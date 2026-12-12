@@ -21,6 +21,7 @@ authors:
     family-names: "Kothari"
     alias: "shreyko-antim"
     website: "https://antimlabs.com"
+  - name: "SimGrammar contributors"
 license: CC-BY-4.0
 url: "https://simgrammar.com/"
 repository-code: "https://github.com/yoheinakajima/simgrammar"

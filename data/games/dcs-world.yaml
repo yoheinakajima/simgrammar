@@ -4,6 +4,7 @@ name: DCS World
 aliases:
 - Digital Combat Simulator
 - DCS
+- DCS World Steam Edition
 summary: A combat flight sim platform of study-level aircraft modules with clickable cockpits and modeled
   subsystems, flown in missions and on multiplayer servers built with a Lua-scriptable mission editor.
 year: 2008
@@ -76,6 +77,9 @@ mechanics:
     modeled systems and how it flies.
 - id: variable-speed
   role: supporting
+store_ids:
+  steam: 223750
+  wikidata: Q684607
 claims:
 - text: 'The `year` value records 2008, when DCS: Black Shark, the first standalone DCS title, was released;
     the free DCS World platform entered open beta in May 2012.'
@@ -89,3 +93,4 @@ provenance:
   created: 2026-10-24-catalog-gf
   reviewed:
   - 2026-10-24-review-fixes
+  - 2026-12-12-store-ids-10-games

@@ -1,0 +1,26 @@
+id: 2026-12-12-store-ids-10-games
+type: run
+kind: catalog
+date: '2026-12-12'
+actor: agent
+operator: kvnloo
+agent:
+  model: claude-sonnet-5-5
+purpose: Add confirmed Steam and Wikidata store ids to 10 PC games (issue 10, store-ids brief).
+method: >-
+  Read each Steam store page (title, developer, release date) and each Wikidata item (label, Steam app id property
+  P1733 where present) and compared them with the record. Steam: Stardew Valley 413150 (ConcernedApe, 26 Feb 2016),
+  AI Dungeon 1519310 (Latitude, 28 Jul 2022), Arma 3 107410 (Bohemia Interactive, 12 Sep 2013), BeamNG.drive 284160
+  (BeamNG, 29 May 2015), DCS World 223750 (Eagle Dynamics SA, 2 Aug 2013), Don't Starve 219740 (Klei Entertainment,
+  23 Apr 2013), Euro Truck Simulator 2 227300 (SCS Software, 12 Oct 2012), Europa Universalis IV 236850 (Paradox,
+  13 Aug 2013). Wikidata: Q49740, Q23013817, Q85738917, Q676123, Q16987803, Q684607, Q3208174, Q2632206 and Q2625075
+  for the matching games. Left without a Steam id: Minecraft is not sold on Steam, so it gets only a Wikidata id.
+  Left without any id: football-manager is a series record, so it gets none. IGDB was not checked (igdb.com
+  returned 403), so no igdb ids were added. Judgement calls: the AI Dungeon Steam page is the 2022 release of the
+  same game as the 2019 AI Dungeon 2 record, so its id is used. Steam lists DCS World as DCS World Steam Edition and
+  Eagle Dynamics SA, so that name was added to aliases. The BeamNG.drive and Don't Starve Steam dates are later than
+  the record years (2013 and 2012), which are the original releases, so the years are unchanged. Euro Truck
+  Simulator 2 (Q2632206) has no English label on Wikidata, so check_sources.py warns that the item did not resolve;
+  it is the right game because its P1733 is 227300.
+contract_version: '1.3'
+proposals: []

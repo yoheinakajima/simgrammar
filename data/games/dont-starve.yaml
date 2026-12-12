@@ -81,6 +81,9 @@ mechanics:
 - id: modding-api
   role: supporting
   note: 'Lua mods distributed through Steam Workshop.'
+store_ids:
+  steam: 219740
+  wikidata: Q3208174
 sources:
 - src-wikipedia-dont-starve
 - src-dontstarvewiki-2026-hunger
@@ -91,3 +94,4 @@ provenance:
   created: 2026-10-24-catalog-gb
   reviewed:
   - 2026-10-25-contributor-readiness
+  - 2026-12-12-store-ids-10-games

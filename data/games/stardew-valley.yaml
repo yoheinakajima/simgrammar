@@ -106,6 +106,9 @@ mechanics:
   note: 'SMAPI, the de facto mod loader, runs C# mods and content packs.'
 influenced_by:
 - harvest-moon
+store_ids:
+  steam: 413150
+  wikidata: Q23013817
 sources:
 - src-wikipedia-stardew-valley
 - src-stardewwiki-2026-friendship
@@ -116,3 +119,4 @@ provenance:
   reviewed:
   - 2026-10-24-review-fixes
   - 2026-10-25-contributor-readiness
+  - 2026-12-12-store-ids-10-games

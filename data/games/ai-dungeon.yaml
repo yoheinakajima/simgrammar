@@ -59,8 +59,13 @@ mechanics:
   role: supporting
   note: Play alternates player input and model output; multiplayer (from April 2020) rotates turns among players'
     characters while the host can edit model output.
+store_ids:
+  steam: 1519310
+  wikidata: Q85738917
 sources:
 - src-wikipedia-ai-dungeon
 status: sourced
 provenance:
   created: 2026-10-24-catalog-gd
+  reviewed:
+  - 2026-12-12-store-ids-10-games

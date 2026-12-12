@@ -124,6 +124,9 @@ mechanics:
   role: supporting
   note: Monthly income fills the treasury and expenses from advisors to army and fleet maintenance drain it;
     running out of money takes loans automatically, and too much debt ends in bankruptcy.
+store_ids:
+  steam: 236850
+  wikidata: Q2625075
 claims:
 - text: The economy screen lists income and expenses, and everything from advisors to fleet maintenance costs
     money.
@@ -141,3 +144,4 @@ provenance:
   reviewed:
   - 2026-10-25-contributor-readiness
   - 2026-10-31-tag-audit-follow-up
+  - 2026-12-12-store-ids-10-games

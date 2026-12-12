@@ -74,6 +74,9 @@ mechanics:
   role: supporting
 - id: modding-api
   role: supporting
+store_ids:
+  steam: 227300
+  wikidata: Q2632206
 sources:
 - src-wikipedia-euro-truck-simulator-2
 - src-steam-2026-euro-truck-simulator-2
@@ -81,3 +84,5 @@ sources:
 status: sourced
 provenance:
   created: 2026-10-24-catalog-gf
+  reviewed:
+  - 2026-12-12-store-ids-10-games

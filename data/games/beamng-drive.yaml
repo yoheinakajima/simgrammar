@@ -61,6 +61,9 @@ mechanics:
     mods updated.
 - id: variable-speed
   role: supporting
+store_ids:
+  steam: 284160
+  wikidata: Q16987803
 claims:
 - text: A free tech demo and paid alpha launched on 2013-08-03 through FastSpring, before Steam Early
     Access on 2015-05-29; the source reports no 1.0 release.
@@ -74,3 +77,4 @@ provenance:
   created: 2026-10-24-catalog-gf
   reviewed:
   - 2026-10-24-review-fixes
+  - 2026-12-12-store-ids-10-games
